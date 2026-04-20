@@ -1,0 +1,21 @@
+{
+  "name": "Cimple Tech",
+  "short_name": "CimpleTech",
+  "description": "Digital Marketing for Small Businesses & Tradies",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f7f4",
+  "theme_color": "#1a4fe0",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
